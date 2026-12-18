@@ -17,7 +17,7 @@
 <body>
   <main>
     <h1>Privacy Policy</h1>
-    <p class="meta">Pi / 圓周率 · Palchess Company Limited · Version 1.0.0 · 17 December 2026</p>
+    <p class="meta">Pi / 圓周率 · Palchess Company Limited · Version 1.0.0 · 18 December 2026</p>
     <p>Contact email: <a href="mailto:admin@palchess.com">admin@palchess.com</a></p>
 
     <p>This policy matches the app privacy manifest shipped in <code>ios/App/App/PrivacyInfo.xcprivacy</code>.</p>
@@ -26,11 +26,17 @@
     <p>Palchess Company Limited publishes Pi / 圓周率 (bundle id <code>com.palchess.pi</code>). The English in-app title is Pi. The zh-HK in-app title is 圓周率.</p>
 
     <h2>Tracking</h2>
-    <p><code>NSPrivacyTracking</code> is <code>false</code>. The app does not track you across other companies’ apps or websites. It does not include a third-party advertising SDK, an analytics SDK, or an ad identifier.</p>
+    <p><code>NSPrivacyTracking</code> is <code>true</code> because the app includes Google AdMob. AdMob may track you across other companies’ apps and websites when you allow App Tracking Transparency. If you deny that prompt, AdMob can still show a limited, non-personalized ad. The prompt appears the first time an ad is needed. It does not appear when the app opens.</p>
+    <p>There is no banner and no ad on the opening screen. Rewarded ads are optional. An interstitial can appear only after a Classic or Chaos miss, when you leave the result, and only after the first three completed games, with at least two minutes between interstitials. Chaos VIP Pack removes interstitial ads.</p>
 
     <h2>Data collection</h2>
-    <p><code>NSPrivacyCollectedDataTypes</code> is an empty list. Palchess does not collect personal data. There is no account, no login, and no Palchess server that receives your name, email, location, contacts, or scores.</p>
-    <p>The app asks the system for no data categories in the privacy manifest.</p>
+    <p>Palchess does not run an account, a login, or a Palchess server that receives your name, email, precise location, contacts, or scores. Google AdMob is the advertising SDK. The privacy manifest lists the data types that SDK uses:</p>
+    <ul>
+      <li>Device ID, used for advertising and measuring ads. This type is marked for tracking.</li>
+      <li>Advertising data, product interaction, coarse location, performance data, and other diagnostic data, used for advertising and measuring ads.</li>
+      <li>Crash data, used to measure the ads SDK.</li>
+    </ul>
+    <p>You can limit tracking in iOS Settings → Privacy &amp; Security → Tracking. Denying tracking does not stop the game.</p>
 
     <h2>What stays on the device</h2>
     <p>Scores and settings are stored locally, for the app’s own use:</p>
@@ -38,11 +44,12 @@
       <li>Settings such as language, mute, sound pack, skin, and the Chaos VIP flag live in the on-device settings record <code>pi.settings.v1</code>.</li>
       <li>The local leaderboard lives in <code>pi.leaderboard.v1</code>.</li>
       <li>On the web build, a Chaos VIP fallback flag may live in <code>pi.chaosvip.v1</code>. On iPhone the unlock comes from StoreKit, not from that flag.</li>
+      <li>The ad frequency record (completed games and the last interstitial time) lives in <code>pi.ads.v1</code>.</li>
     </ul>
     <p>The privacy manifest declares one accessed API: <code>NSPrivacyAccessedAPICategoryUserDefaults</code>, reason <code>CA92.1</code>. That reason means the app reads and writes its own preferences, the kind only this app can access. It is not used to build a tracking profile.</p>
 
     <h2>Apple services</h2>
-    <p>The optional Chaos VIP Pack (<code>com.palchess.pi.chaosvip</code>) is a non-consumable sold through Apple StoreKit. Apple processes the payment. Palchess does not receive your card number. Restore Purchases is inside the Hand skin dialog on the home screen.</p>
+    <p>The optional Chaos VIP Pack (<code>com.palchess.pi.chaosvip</code>) is a non-consumable sold through Apple StoreKit. Apple processes the payment. Palchess does not receive your card number. It removes interstitial ads, unlocks the Hand skin, and continues the same run once without watching an ad. Restore Purchases is inside the Hand skin dialog on the home screen.</p>
     <p>Game Center leaderboards, when you open them on iPhone, are Apple’s service. A submitted score goes to Game Center, not to a Palchess server. Palchess does not get a copy. If Game Center is unavailable, the local board on the device still works. Game Center is not required to play.</p>
 
     <h2>Contact</h2>
@@ -50,11 +57,13 @@
 
     <h2 lang="zh-Hant">私隱政策（繁體）</h2>
     <p>出版者係 Palchess Company Limited。應用程式叫 Pi / 圓周率。套件識別碼係 <code>com.palchess.pi</code>。英文介面標題係 Pi，香港繁體標題係圓周率。</p>
-    <p><code>NSPrivacyTracking</code> 係 <code>false</code>。冇第三方廣告追蹤，亦冇廣告 SDK 或者分析 SDK。</p>
-    <p><code>NSPrivacyCollectedDataTypes</code> 係空列表。Palchess 唔收集個人資料。冇帳戶，冇登入，亦冇一部 Palchess 伺服器收你嘅名、電郵、位置、通訊錄或者成績。</p>
-    <p>成績同設定儲存喺部機本地：設定係 <code>pi.settings.v1</code>，本地排行榜係 <code>pi.leaderboard.v1</code>。網頁版可能有一個混沌貴賓包後備旗標 <code>pi.chaosvip.v1</code>。喺 iPhone，解鎖嚟自 StoreKit，唔係嚟自呢個旗標。</p>
-    <p>私隱清單只申報 <code>NSPrivacyAccessedAPICategoryUserDefaults</code>，原因碼 <code>CA92.1</code>。即係應用程式讀寫自己嘅偏好設定，唔係用嚟追蹤。</p>
-    <p>混沌貴賓包（<code>com.palchess.pi.chaosvip</code>）經 Apple StoreKit 付款。Palchess 收唔到你嘅卡號。恢復購買喺主畫面鬼手付費視窗入面。遊戲中心係 Apple 嘅服務，分數去遊戲中心，唔去 Palchess 伺服器。遊戲中心用唔到，本地排行榜一樣用到。</p>
+    <p><code>NSPrivacyTracking</code> 係 <code>true</code>，因為應用程式用 Google AdMob。你准許追蹤之後，AdMob 可以喺其他公司嘅應用程式同網站追蹤你。你拒絕追蹤，仍然可以見到有限度、唔個人化嘅廣告。追蹤提示喺第一次需要廣告先至出現，唔會喺打開應用程式嗰刻彈出。</p>
+    <p>冇橫額廣告，開場畫面亦冇廣告。獎勵式廣告係自己揀。插頁式廣告只會喺經典糊臉或者搞心態地獄打錯、糊臉之後離開結算先至可能出現，而且頭三局唔會彈，兩次之間至少隔兩分鐘。混沌貴賓包會移除插頁式廣告。</p>
+    <p>Palchess 冇帳戶，冇登入，亦冇一部 Palchess 伺服器收你嘅名、電郵、精確位置、通訊錄或者成績。廣告 SDK 係 Google AdMob。私隱清單列出佢用到嘅資料：裝置識別碼（用於廣告同衡量成效，標明用嚟追蹤）、廣告資料、產品互動、粗略位置、效能資料、其他診斷資料，以及當機資料。</p>
+    <p>你可以喺 iOS 設定 → 私隱與保安 → 追蹤度限制追蹤。拒絕追蹤唔會令遊戲玩唔到。</p>
+    <p>成績同設定儲存喺部機本地：設定係 <code>pi.settings.v1</code>，本地排行榜係 <code>pi.leaderboard.v1</code>，廣告頻率紀錄係 <code>pi.ads.v1</code>。網頁版可能有一個混沌貴賓包後備旗標 <code>pi.chaosvip.v1</code>。喺 iPhone，解鎖嚟自 StoreKit，唔係嚟自呢個旗標。</p>
+    <p>私隱清單申報 <code>NSPrivacyAccessedAPICategoryUserDefaults</code>，原因碼 <code>CA92.1</code>。即係應用程式讀寫自己嘅偏好設定。</p>
+    <p>混沌貴賓包（<code>com.palchess.pi.chaosvip</code>）經 Apple StoreKit 付款。Palchess 收唔到你嘅卡號。佢移除插頁式廣告，解鎖鬼手造型，繼續同一局唔使睇片。恢復購買喺主畫面鬼手付費視窗入面。遊戲中心係 Apple 嘅服務，分數去遊戲中心，唔去 Palchess 伺服器。遊戲中心用唔到，本地排行榜一樣用到。</p>
     <p>聯絡電郵：<a href="mailto:admin@palchess.com">admin@palchess.com</a></p>
   </main>
 </body>
