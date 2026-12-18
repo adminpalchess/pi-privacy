@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Pi / 圓周率</title>
+  <style>
+    body { margin: 0; font: 17px/1.5 "Iowan Old Style", Palatino, "Songti TC", "PingFang HK", serif; color: #1b2240; background: #fff6d8; }
+    main { max-width: 40rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    h1 { font-size: 1.8rem; line-height: 1.2; margin-bottom: 0.25rem; }
+    h2 { font-size: 1.25rem; margin-top: 2rem; }
+    p, li { margin: 0.6rem 0; }
+    .meta { color: #3d4666; }
+    code { font-family: ui-monospace, "SFMono-Regular", Menlo, monospace; font-size: 0.92em; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Pi / 圓周率 · Palchess Company Limited · Version 1.0.0 · 17 December 2026</p>
+    <p>Contact email: <a href="mailto:admin@palchess.com">admin@palchess.com</a></p>
+
+    <p>This policy matches the app privacy manifest shipped in <code>ios/App/App/PrivacyInfo.xcprivacy</code>.</p>
+
+    <h2>Who publishes the app</h2>
+    <p>Palchess Company Limited publishes Pi / 圓周率 (bundle id <code>com.palchess.pi</code>). The English in-app title is Pi. The zh-HK in-app title is 圓周率.</p>
+
+    <h2>Tracking</h2>
+    <p><code>NSPrivacyTracking</code> is <code>false</code>. The app does not track you across other companies’ apps or websites. It does not include a third-party advertising SDK, an analytics SDK, or an ad identifier.</p>
+
+    <h2>Data collection</h2>
+    <p><code>NSPrivacyCollectedDataTypes</code> is an empty list. Palchess does not collect personal data. There is no account, no login, and no Palchess server that receives your name, email, location, contacts, or scores.</p>
+    <p>The app asks the system for no data categories in the privacy manifest.</p>
+
+    <h2>What stays on the device</h2>
+    <p>Scores and settings are stored locally, for the app’s own use:</p>
+    <ul>
+      <li>Settings such as language, mute, sound pack, skin, and the Chaos VIP flag live in the on-device settings record <code>pi.settings.v1</code>.</li>
+      <li>The local leaderboard lives in <code>pi.leaderboard.v1</code>.</li>
+      <li>On the web build, a Chaos VIP fallback flag may live in <code>pi.chaosvip.v1</code>. On iPhone the unlock comes from StoreKit, not from that flag.</li>
+    </ul>
+    <p>The privacy manifest declares one accessed API: <code>NSPrivacyAccessedAPICategoryUserDefaults</code>, reason <code>CA92.1</code>. That reason means the app reads and writes its own preferences, the kind only this app can access. It is not used to build a tracking profile.</p>
+
+    <h2>Apple services</h2>
+    <p>The optional Chaos VIP Pack (<code>com.palchess.pi.chaosvip</code>) is a non-consumable sold through Apple StoreKit. Apple processes the payment. Palchess does not receive your card number. Restore Purchases is inside the Hand skin dialog on the home screen.</p>
+    <p>Game Center leaderboards, when you open them on iPhone, are Apple’s service. A submitted score goes to Game Center, not to a Palchess server. Palchess does not get a copy. If Game Center is unavailable, the local board on the device still works. Game Center is not required to play.</p>
+
+    <h2>Contact</h2>
+    <p>Palchess Company Limited: <a href="mailto:admin@palchess.com">admin@palchess.com</a></p>
+
+    <h2 lang="zh-Hant">私隱政策（繁體）</h2>
+    <p>出版者係 Palchess Company Limited。應用程式叫 Pi / 圓周率。套件識別碼係 <code>com.palchess.pi</code>。英文介面標題係 Pi，香港繁體標題係圓周率。</p>
+    <p><code>NSPrivacyTracking</code> 係 <code>false</code>。冇第三方廣告追蹤，亦冇廣告 SDK 或者分析 SDK。</p>
+    <p><code>NSPrivacyCollectedDataTypes</code> 係空列表。Palchess 唔收集個人資料。冇帳戶，冇登入，亦冇一部 Palchess 伺服器收你嘅名、電郵、位置、通訊錄或者成績。</p>
+    <p>成績同設定儲存喺部機本地：設定係 <code>pi.settings.v1</code>，本地排行榜係 <code>pi.leaderboard.v1</code>。網頁版可能有一個混沌貴賓包後備旗標 <code>pi.chaosvip.v1</code>。喺 iPhone，解鎖嚟自 StoreKit，唔係嚟自呢個旗標。</p>
+    <p>私隱清單只申報 <code>NSPrivacyAccessedAPICategoryUserDefaults</code>，原因碼 <code>CA92.1</code>。即係應用程式讀寫自己嘅偏好設定，唔係用嚟追蹤。</p>
+    <p>混沌貴賓包（<code>com.palchess.pi.chaosvip</code>）經 Apple StoreKit 付款。Palchess 收唔到你嘅卡號。恢復購買喺主畫面鬼手付費視窗入面。遊戲中心係 Apple 嘅服務，分數去遊戲中心，唔去 Palchess 伺服器。遊戲中心用唔到，本地排行榜一樣用到。</p>
+    <p>聯絡電郵：<a href="mailto:admin@palchess.com">admin@palchess.com</a></p>
+  </main>
+</body>
+</html>
